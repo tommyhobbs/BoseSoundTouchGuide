@@ -1,0 +1,9 @@
+{
+  "audio": {
+    "hasPlaylist": false,
+    "isRealtime": true,
+    "streamUrl": "http://streams.radiomast.io/nts1"
+  },
+  "name": "NTS 1",
+  "streamType": "liveRadio"
+}

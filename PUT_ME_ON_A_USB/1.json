@@ -1,0 +1,9 @@
+{
+  "audio": {
+    "hasPlaylist": false,
+    "isRealtime": true,
+    "streamUrl": "http://doyouworld.out.airtime.pro/doyouworld_a"
+  },
+  "name": "AC/DC",
+  "streamType": "liveRadio"
+}

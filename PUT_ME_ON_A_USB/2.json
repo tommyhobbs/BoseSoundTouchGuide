@@ -1,0 +1,9 @@
+{
+  "audio": {
+    "hasPlaylist": false,
+    "isRealtime": true,
+    "streamUrl": "http://voicesradio.out.airtime.pro/voicesradio_a"
+  },
+  "name": "Voices",
+  "streamType": "liveRadio"
+}

@@ -1,0 +1,9 @@
+{
+  "audio": {
+    "hasPlaylist": false,
+    "isRealtime": true,
+    "streamUrl": "http://worldwidefm.out.airtime.pro/worldwidefm_b"
+  },
+  "name": "worldwide FM",
+  "streamType": "liveRadio"
+}

@@ -1,0 +1,9 @@
+{
+  "audio": {
+    "hasPlaylist": false,
+    "isRealtime": true,
+    "streamUrl": "http://loosefm.radiocult.fm/stream"
+  },
+  "name": "Loose FM",
+  "streamType": "liveRadio"
+}
