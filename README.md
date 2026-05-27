@@ -47,7 +47,7 @@ I am on an M3 mac running MacOS 26.4.1 using zsh (the default terminal). Things 
 
    at this point you're controlling the speaker
 
-1. Optional - Make sure you can come pack without needing the usb again by typing `touch /mnt/nv/remote_services`
+1. Recommended - Make sure you can ssh back onto the speaker without needing the usb again by typing `touch /mnt/nv/remote_services`
 
 ### Extra Links
 
